@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Independence Day - About India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Music -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <header>
+        <h1>About India</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="quotes.html">Quotes</a>
+            <a href="about.html">About India</a>
+        </nav>
+    </header>
+
+    <section>
+        <button class="music-btn" onclick="playMusic()">🎵 Play Music</button>
+
+        <div class="card">
+            <h2>History</h2>
+            <p>India gained independence from British rule on 15th August 1947, after a long struggle led by countless freedom fighters.</p>
+        </div>
+
+        <div class="card">
+            <h2>Culture</h2>
+            <p>India is known for its rich cultural heritage, diversity, festivals, languages, and traditions.</p>
+        </div>
+
+        <div class="card">
+            <h2>Achievements</h2>
+            <p>India has made significant progress in science, technology, sports, and global leadership since independence.</p>
+        </div>
+    </section>
+
+    <footer>
+        Designed by Karan
+    </footer>
+
+    <script>
+        function playMusic() {
+            document.getElementById("bgMusic").play();
+        }
+    </script>
+</body>
+</html>
